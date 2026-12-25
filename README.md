@@ -6,3 +6,5 @@ Consulta de efemérides libertarias por día y taller de video: formato vertical
 - `recorridos-3d/`: el editor anterior, con recorridos 3D.
 
 Fuente de los textos: Anarcoefemèrides, Ateneu Llibertari Estel Negre (estelnegre.org).
+
+Motor 3D: three.js (MIT). Recorte de personas: U²-Net p (Apache 2.0) con ONNX Runtime Web (MIT). MP4: mp4-muxer (MIT).
